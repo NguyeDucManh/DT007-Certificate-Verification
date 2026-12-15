@@ -1,4 +1,4 @@
-﻿.venv/
+.venv/
 venv/
 __pycache__/
 *.pyc
@@ -10,3 +10,7 @@ __pycache__/
 *.pem
 *.p12
 *.pfx
+.cache/
+.pytest_tmp/
+.pytest_extensions/
+.pytest_ct_pipeline/
