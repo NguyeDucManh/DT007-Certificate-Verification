@@ -14,3 +14,14 @@ __pycache__/
 .pytest_tmp/
 .pytest_extensions/
 .pytest_ct_pipeline/
+
+# Extracted copies used for local submission checks
+/dist/*_checkout/
+
+# Local test workspaces and editor leftovers
+/.pytest_*/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
+~$*
