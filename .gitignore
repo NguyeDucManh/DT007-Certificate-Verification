@@ -25,3 +25,11 @@ htmlcov/
 .DS_Store
 Thumbs.db
 ~$*
+
+# Local outputs
+/dist/
+/reports/
+/experiments/results.csv
+/experiments/summary.json
+/experiments/baseline_before_partial_chain_fix/
+!/config/ct_log_list_pubkey.pem
